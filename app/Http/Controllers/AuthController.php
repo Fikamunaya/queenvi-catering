@@ -33,8 +33,6 @@ class AuthController extends Controller
                 'nama' => $validated['nama'],
                 'email' => $validated['email'],
                 'no_hp' => $validated['no_hp'] ?? null,
-                'jenis_kelamin' => $validated['jenis_kelamin'],
-                'alamat' => $validated['alamat'],
                 'password' => Hash::make($validated['password']),
                 'role' => 'pelanggan',
             ]);
